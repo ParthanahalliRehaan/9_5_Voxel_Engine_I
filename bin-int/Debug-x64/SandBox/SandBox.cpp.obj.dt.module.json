@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\Users\\rehaa\\20_Voxel_Engine_I\\bin-int\\Debug-x64\\SandBox\\SandBox.obj",
+            "outputs": [
+                "C:\\Users\\rehaa\\20_Voxel_Engine_I\\bin-int\\Debug-x64\\SandBox\\SandBox.cpp.obj.dt.module.json",
+                "C:\\Users\\rehaa\\20_Voxel_Engine_I\\bin-int\\Debug-x64\\SandBox\\SandBox.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

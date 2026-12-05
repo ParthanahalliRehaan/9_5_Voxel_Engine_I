@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\rehaa\\20_voxel_engine_i\\voxel\\src\\voxel\\application.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\rehaa\\20_voxel_engine_i\\voxel\\src\\voxel\\core.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

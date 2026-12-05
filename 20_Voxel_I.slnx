@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="SandBox/SandBox.vcxproj" Id="3e10ecc8-0dac-4cfb-9ee8-0b085b66b6b8" />
+  <Project Path="Voxel/Voxel.vcxproj" Id="446f6ed7-273b-489f-bc2c-722aa02a317d" />
+</Solution>
