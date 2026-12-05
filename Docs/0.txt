@@ -1,0 +1,48 @@
+1. CPU Architecture Notes: CISC, RISC, x64, and ARM64
+
+
+1. Core Definitions
+
+• ARM: Advanced RISC Machines (originally Acorn RISC Machine).
+• CISC: Complex Instruction Set Computing.
+• RISC: Reduced Instruction Set Computing.
+• x64 (or AMD64 / x86_64): The 64-bit version of the x86 architecture (used by Intel and AMD).
+• ARM64 (or aarch64): The 64-bit version of the ARM architecture (used by Apple Silicon, Qualcomm Snapdragon, etc.).
+
+2. How the Layers Fit Together
+
+A processor's identity is defined by three distinct layers:
+1. Design Philosophy: How instructions are structured (CISC vs. RISC).
+2. Instruction Set Architecture (ISA): The specific machine language the CPU understands (x86 vs. ARM vs. RISC-V).
+3. Bitness (Data Width): How much data the CPU processes at once and how much RAM it can address (32-bit vs. 64-bit).
+
+System Label	Instruction Family	Design Philosophy	Bitness	Common Chips
+x64 / AMD64	x86	CISC	64-bit	Intel Core, AMD Ryzen
+ARM64 / aarch64	ARM	RISC	64-bit	Apple M-series, Snapdragon
+x86 / i386	x86	CISC	32-bit	Legacy Intel/AMD PCs
+RISC-V (RV64)	RISC-V (Open-source)	RISC	64-bit	Dev boards, microcontrollers
+
+
+3. CISC vs. RISC Comparison
+
+
+Feature	CISC (Complex)	RISC (Reduced)
+Instruction Style	Few, complex instructions that do multiple steps at once.	Many simple, uniform instructions that do one small step each.
+Execution Speed	Variable (takes multiple clock cycles per instruction).	Predictable (typically 1 instruction per clock cycle).
+Complexity Focus	Heavy lifting is done by hardware (complex circuitry).	Heavy lifting is done by software/compilers (simpler circuitry).
+Power & Heat	Higher power consumption and heat output.	High power efficiency and low heat.
+Code Size	Smaller program files (fewer lines of assembly).	Larger program files (more lines of assembly).
+
+Note: Modern x64 CISC processors internally translate complex instructions into smaller, RISC-like micro-operations to boost speed.
+
+4. Quick Check Commands (Find Your PC's Architecture)
+
+• Windows: Press Win + R → type msinfo32 → check System Type (x64-based PC or ARM64-based PC).
+• macOS: Click Apple Menu () → About This Mac → check Chip (Apple M1/M2/M3 = ARM64, Intel = x64).
+• Linux: Open terminal → run uname -m (x86_64 = x64, aarch64 = ARM64).
+
+5. Common Misconceptions
+
+• "ACM" is not a CPU architecture: The "R" in ARM stands for RISC. There is no "ACM" for CISC.
+• "AMD64" works on Intel: AMD created the 64-bit extension for x86 first, so installers labeled AMD64 are the standard 64-bit files for both Intel and AMD processors.
+Would you like me to format these notes into a downloadable Markdown (.md) or PDF file, or add a section on how this affects C++ compilation and memory alignment?
