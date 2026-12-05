@@ -1,0 +1,60 @@
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache and temporary files
+.vs/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.db
+*.db-shm
+*.db-wal
+
+# Build results and binaries
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+bin/
+bin-int/
+
+# Compiled Object files, Executables, and Libraries
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.ipdb
+*.iobj
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Package Managers (vcpkg / NuGet)
+vcpkg_installed/
+*.nupkg
+*.snupkg
+packages/
+

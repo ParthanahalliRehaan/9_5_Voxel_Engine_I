@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Voxel">
+      <UniqueIdentifier>{7325520E-DF39-7ABF-A8BB-1D1F148F76F0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Voxel.h" />
+    <ClInclude Include="src\Voxel\Application.h">
+      <Filter>Voxel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Voxel\Core.h">
+      <Filter>Voxel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Voxel\Log.h">
+      <Filter>Voxel</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Voxel\RootPoint.h">
+      <Filter>Voxel</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Voxel\Application.cpp">
+      <Filter>Voxel</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Voxel\Log.cpp">
+      <Filter>Voxel</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
