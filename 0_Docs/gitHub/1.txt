@@ -1,0 +1,16 @@
+To delete the very first (and only) commit in a repository while keeping your files, run git update-ref -d HEAD.
+Standard commands like git reset HEAD~1 fail on a single-commit repository because there is no parent commit (HEAD~1) to point back to.
+
+Options for Resetting Your Initial Commit
+
+• Keep all files staged (Recommended): Run git update-ref -d HEAD. This deletes the initial commit and resets the branch back to an unborn state, leaving all your files staged and ready for a fresh git commit.
+• Keep all files unstaged: Run git update-ref -d HEAD followed by git reset. Your files remain intact on your hard drive, but they are removed from the staging area.
+• Delete the commit and wipe all files: Run git update-ref -d HEAD followed by git rm -rf .. (Warning: This permanently deletes your working files).
+
+Caveat
+
+If you have already pushed this initial commit to a remote repository (like GitHub), you will need to force-push after making your new initial commit using git push --force.
+If you let me know:
+• Whether you've already pushed this initial commit to GitHub or another remote
+• If you want to keep or delete the files
+I can give you the exact next commands to run.
